@@ -53,19 +53,21 @@ No request from Ramit. Picked by the weekly run: Behind the studio hasn't been u
 - Risk: Talking about price can feel salesy; keep it plain and short.
 
 ## Decisions
-- Angle: A — Fifteen minutes, three fixes (picked on the Desk 2026-11-25, no notes)
+- Angle: B — The first two minutes (re-picked on the Desk 2026-11-26, no notes; was A on 2026-11-25)
 - CTA: Book a $99 video audit
 - Make (final): LinkedIn post, Facebook post, IG carousel, Newsletter, Article, LinkedIn video
 - 2026-11-25 (daily run): LinkedIn post, Facebook post, newsletter, article and video were written on the Desk (Write now) after the angle pick, so kept as written apart from voice fixes. The “founder sent us a 40-page audit she’d paid for” story was invented (nothing in the proof list), so it is now a plain “say the report is 40 pages” example. Baymard’s 42% corrected from “cart abandoners” to US online shoppers. Placeholder store link replaced with ovxs.studio; Speed, SEO & Conversion service linked in the article. IG carousel written and built (7 slides, Coastline).
+- 2026-11-26 (daily run): angle changed from A to B, so every format was redrafted around the four checks (what you sell, product page, trust, checkout). The A-era Desk drafts (Write now, 2026-11-25) predate the new pick and were replaced; `desk_drafts` cleared so they aren't synced back. Proof: audit terms, Baymard’s 32 checkout improvements, Halm’s 4.8 stars from 400+ reviews. The 42% “just browsing” stat dropped (not part of angle B). Carousel rebuilt: 7 slides, Studio Notes, photo-led cover (previous carousel was Evergreen with a photo cover; this one was Coastline with a stat cover). Article retitled for the keyword “Shopify store audit”, links the Halm case study.
 - Preview: https://claude.ai/artifact/HtWAzLbddKd8mwmGbnDntU
 
 ## Photos
 | File | Source | Photographer | Page |
 |---|---|---|---|
-| li-cover.jpg | Unsplash Hx-4TbpsoIw | Justin Morgan | https://unsplash.com/photos/black-pen-on-white-notebook-Hx-4TbpsoIw |
-| papers.jpg | Unsplash BdwZg4--fyI | Giuseppe Famiani | https://unsplash.com/photos/a-close-up-of-a-messy-stack-of-papers-and-files-BdwZg4--fyI |
+| cover.jpg | Unsplash bRKA2kGOHKQ | Georgia de Lotz | https://unsplash.com/photos/a-hand-holding-a-cellphone-bRKA2kGOHKQ (slide 1) |
+| li-phone.jpg | Unsplash pK3ozoRgQGc | Ruan Richard Rodrigues | https://unsplash.com/photos/a-woman-holding-a-cell-phone-in-her-hands-pK3ozoRgQGc (LinkedIn graphic) |
+| backups on the Desk | Unsplash nNOSGTNPZFE (Georgia de Lotz), plus the two above swapped | | not downloaded unless picked |
 
 ## SEO (articles only)
-- Target keyword: video audit
-- Meta description: A $99 video audit is a 15-minute walkthrough of your store with three ranked fixes you can act on this month. Here’s what’s inside.
-- Slug: /blogs/journal/whats-inside-a-99-video-audit
+- Target keyword: Shopify store audit
+- Meta description: What we check in the first two minutes of a Shopify store audit, in order, so you can run the same four checks on your own store today.
+- Slug: /blogs/journal/first-two-minutes-of-a-shopify-store-audit
