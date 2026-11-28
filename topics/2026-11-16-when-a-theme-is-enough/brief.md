@@ -62,11 +62,12 @@ No request from Ramit. Picked by the weekly run on 2026-11-16: no new Desk reque
 - CTA: Book a $99 video audit
 - Make (final): LinkedIn post, Facebook post, IG carousel, Newsletter
 - 2026-11-25 (daily run): LinkedIn post, Facebook post and newsletter were written on the Desk (Write now) after the angle pick, so kept as written apart from voice fixes. The “founder came to us last year” story was invented (nothing in the proof list), so it is now a plain “say you’re planning” example. Paid themes corrected to “$400 or more” as Shopify has it. Link corrected to ovxs.studio. LinkedIn cut to under 250 words. IG carousel written and built (8 slides, Evergreen). No client example for each of the five signs: add real ones if you have them.
+- 2026-11-28 (daily run): Desk changes synced. Photos picked on the Desk downloaded and credited: LinkedIn graphic Ben Kolde, slide 1 charlesdeluvio, slide 4 Eduardo Soares (old cover, li-cover and catalogue files removed). Coastline scheme kept. Review note on this card read only “dont”; a fuller note arrived on the $99 audit card a minute later (“dont include the book store audit part in the last slide, instead include - not sure what to do ? let us find out”) and that card was then moved back to review, so it was read as meant for this piece. Last slide now: eyebrow “Studio OVXS”, “None of the five? Keep your theme.”, “Not sure what to do?”, button “Let us find out →”. Caption, posts and newsletter untouched. All graphics re-rendered as PNGs and re-uploaded; back in review.
 - Preview: https://claude.ai/artifact/Pc48FeCZviHp7uAEuZbwP1
 
 ## Photos
 | File | Source | Photographer | Page |
 |---|---|---|---|
-| cover.jpg | Unsplash IliCVGFNUng | Alexander Mass | https://unsplash.com/photos/colorful-mugs-and-knitted-items-on-shelves-IliCVGFNUng |
-| li-cover.jpg | Unsplash wwTpWxyhaC0 | loli mass | https://unsplash.com/photos/woven-straw-baskets-with-colorful-patterns-wwTpWxyhaC0 |
-| catalogue.jpg | Unsplash ysv-Ty3JdV8 | Anastasiia Abramtsova | https://unsplash.com/photos/a-shop-interior-filled-with-wooden-crafts-bags-and-souvenirs-ysv-Ty3JdV8 |
+| li-cover-2.jpg (LinkedIn graphic) | Unsplash bs2Ba7t69mM | Ben Kolde | https://unsplash.com/photos/bs2Ba7t69mM |
+| cover-2.jpg (slide 1) | Unsplash DgoyKNgPiFQ | charlesdeluvio | https://unsplash.com/photos/DgoyKNgPiFQ |
+| catalogue-2.jpg (slide 4) | Unsplash LtZg1g-vBT4 | Eduardo Soares | https://unsplash.com/photos/LtZg1g-vBT4 |

@@ -55,7 +55,7 @@ What’s your store asking for that your theme can’t give it?
 5. 04 · Apps (type) — You keep paying apps *to patch one gap.*
 6. 05 · Key page — One page matters. *The theme blocks it.* — It matters to your sales, and no setting makes it work.
 7. The fix (stat $250) — Fix only that, with *one custom section.* — From $250. A Growth build, from $6,500, is for when it’s truly needed.
-8. CTA — None of the five? *Keep your theme.* — Not sure? $99, a recorded walkthrough and three ranked fixes. — Book a $99 video audit →
+8. CTA — None of the five? *Keep your theme.* — Not sure what to do? — Let us find out →
 
 Caption:
 
