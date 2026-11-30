@@ -1,5 +1,5 @@
 # Why I talk founders out of projects
-Pillar: Founder POV · Audience: Everyone · Make: LinkedIn post, LinkedIn video · CTA: Book a $99 video audit · Status: awaiting-decision
+Pillar: Founder POV · Audience: Everyone · Make: LinkedIn post, LinkedIn video · CTA: Book a $99 video audit · Status: review
 
 ## Raw input
 None. Picked by the weekly run on 2026-11-30: no new Desk requests, Ovi logs not checked, and Founder POV is the only pillar not used in the last two weeks of `tracker.csv` (last used 2026-11-12). Topic taken from the pillar's example list ("saying no to projects"). Make follows the pillar's best formats (personal LinkedIn post + video) instead of the LinkedIn post + Article default.
@@ -56,13 +56,16 @@ None. Picked by the weekly run on 2026-11-30: no new Desk requests, Ovi logs not
 - Risk: Can sound picky or arrogant; each "no" needs the cheaper alternative right next to it.
 
 ## Decisions
-- Angle:
-- Must include:
-- Must avoid:
-- CTA:
-- Make (final):
-- Decided on:
+- Angle: C — Three projects I’ll turn down (picked on the Desk, no notes)
+- Must include: each “no” paired with the cheaper alternative (from the angle’s risk note)
+- Must avoid: invented clients; the call is told as a pattern (“a call I get most months”)
+- CTA: Book a $99 video audit
+- Make (final): LinkedIn post, LinkedIn video
+- Decided on: 2026-11-30 (Desk)
+- 2026-11-30 (daily run): drafted LinkedIn post (220 words) and LinkedIn video script (about 75 seconds), first person for Ramit’s personal LinkedIn. Stat used: Baymard, up to 35% lift from checkout changes alone (sourced). Graphic: Evergreen, dark panel, “Three projects I’ll turn down.” First photo pick (a planner with Asian-script dates, dark) rejected as a possible location hint; replaced. In review.
 
 ## Photos
 | File | Source | Photographer | Page |
 |---|---|---|---|
+| assets/li-cover.jpg (LinkedIn graphic) | Unsplash | Miom _0326 | https://unsplash.com/photos/S5qVEhukVH0 |
+| Desk backups (not downloaded) | Unsplash | Andrii Solok (t6vwJ1WBH8g), Annie Spratt (nXIXGGuNadw) | — |
