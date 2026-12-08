@@ -1,5 +1,5 @@
 # Your holiday numbers are the best audit you’ll get this year
-Pillar: Honest advice · Audience: Growing stores · Make: LinkedIn post, IG carousel, Newsletter · CTA: Book a $99 video audit · Status: awaiting-decision
+Pillar: Honest advice · Audience: Growing stores · Make: LinkedIn post, Facebook post, IG carousel, Newsletter, Article · CTA: Book a $99 video audit · Status: review
 
 ## Raw input
 No request from Ramit. Picked by the weekly run on 2026-12-07: no new Desk requests (both requests on the Desk are picked tests). Ovi logs not checked: the read-only wrangler call got no permission verdict in this unattended run. Picked because Honest advice hasn’t been used in the last two weeks of tracker.csv (last: “When a theme is enough”, 2026-11-16) and it’s timely: Black Friday Cyber Monday has just finished, so every growing store is sitting on its busiest data of the year. Kept apart from “Why beautiful stores still underperform” (dropped) and the $99 audit piece: this is about reading your own peak-season numbers, not a general checklist. Make chosen from the pillar’s best formats, plus a Newsletter because the timing suits one.
@@ -59,13 +59,19 @@ NRF returns figures were considered but the page couldn’t be read, so no retur
 - Risk: We have no sourced retention stat for holiday buyers, so every claim about repeat rates must be “in our experience”.
 
 ## Decisions
-- Angle:
-- Must include:
-- Must avoid:
+- Angle: B — Write it down now, fix it in January (picked on the Desk, no notes)
+- Must include: —
+- Must avoid: —
 - CTA: Book a $99 video audit
-- Make (final):
-- Decided on:
+- Make (final): LinkedIn post, Facebook post, IG carousel, Newsletter, Article
+- Decided on: 2026-12-08 (Desk); tapped Publish now, so drafted in the daily run the same day
+- LinkedIn post, Facebook post, Newsletter and Article written by Ramit on the Desk (Write now). Kept as written; voice fixes only: curly apostrophes, and the audit link changed from studioovxs.com to ovxs.studio.
+- Flagged for Ramit, not changed: the founder story (checkout button too low, fixed in January) in the LinkedIn post and article must be a real client moment, or be reworded as an example; “store tweaks from $300” comes from knowledge.js, not voice.md’s published prices; the Halm line in the article says “the result was”, which reads as if we caused the rating.
+- IG carousel drafted by the daily run: 7 slides, Deep Field scheme (previous carousel was Poster), photo cover (previous was type-only). Layouts: photo, stat, split, type.
 
 ## Photos
 | File | Source | Photographer | Page |
 |---|---|---|---|
+| cover.jpg (LinkedIn graphic, slide 1) | Unsplash 8eSrC43qdro | Hannah Olinger | https://unsplash.com/photos/a-person-writing-on-a-piece-of-paper-with-a-pen-8eSrC43qdro |
+| boxes.jpg (slide 2) | Unsplash gh6uXXV9a5I | Andrew Bright | see assets/credits.json |
+| notes.jpg (slide 4) | Unsplash nbEAejJMCG8 | Mei moon Lee | https://unsplash.com/photos/a-person-writing-on-a-notebook-with-a-pen-nbEAejJMCG8 |

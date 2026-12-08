@@ -60,7 +60,7 @@ Scheme: Deep Field. 7 slides.
 3. Where to look (stat 56.4%) — Of holiday online sales *were on a phone.* — Whatever leaked on mobile is your list. (Source: Adobe, 2026)
 4. 01 · Keep a list (split photo) — The page, the device, *the day.* — A line in a shared note is enough.
 5. 02 · Read, then pick (type) — Two or three pages. *Not ten.*
-6. 03 · Small jobs (stat $250) — One custom section, *not a launch.* — Fix them in the quiet weeks, one at a time.
+6. 03 · Small jobs (stat $250) — One custom section, *not a launch.* — Custom sections start from $250. One page at a time, in the quiet weeks.
 7. CTA · Video audit · $99 — Not sure what leaked? *We’ll look.* — A 10–15 minute walkthrough and three ranked fixes. No logins, no call. — Book a $99 video audit →
 
 Caption:
