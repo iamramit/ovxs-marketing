@@ -1,5 +1,6 @@
-# Moving to Shopify without losing your Google rankings
-Pillar: Shopify know-how · Audience: Movers · Make: Article, LinkedIn post, IG carousel · CTA: Book a $99 video audit · Status: awaiting-decision
+# Four signs it’s time to move to Shopify
+(was: Moving to Shopify without losing your Google rankings)
+Pillar: Shopify know-how · Audience: Movers · Make: Article, LinkedIn post, IG carousel · CTA: Book a $99 video audit · Status: review
 
 ## Raw input
 No request from Ramit. Picked by the weekly run on 2026-11-16: no new Desk requests, and Ovi logs couldn’t be checked (wrangler not signed in). All five pillars were used in the last two weeks and a Proof piece ran on 2026-11-02, so topics came from the weekly mix in pillars.md (one Shopify know-how, two Honest advice). “Migrating without losing SEO” is an example topic in pillars.md, and the Movers audience hasn’t had a piece yet in tracker.csv. Make taken from the pillar’s best formats.
@@ -30,6 +31,12 @@ No request from Ramit. Picked by the weekly run on 2026-11-16: no new Desk reque
 | Domain migrations (not platform moves): across 892 migrations, it took an average of 523 days to regain the old domain’s organic traffic, and 17% hadn’t after 1,000 days. Use only to argue “keep your domain if you can”. | https://www.searchenginejournal.com/study-how-long-should-seo-migration-take/492050/ | 2025 |
 | Not used: “20–40% traffic loss in 90 days” and “60% of migrations lose traffic” — vendor blogs, no primary study found. | — | — |
 
+### Added 2026-12-08 for Ramit’s angle
+| Claim | Source | Year |
+|---|---|---|
+| Shopify’s commissioned study: total cost of ownership about 33% better on average than Adobe Commerce, Salesforce Commerce Cloud, BigCommerce and WooCommerce (fieldwork Dec 2023–Jan 2024). Vendor-commissioned, firm unnamed: quoted as “Shopify’s own comparison”, direction not proof. | https://www.shopify.com/TCO | 2024 |
+| Not used: “Shopify checkout converts up to 36% better” — commissioned, unpublished, and from 2023 (older than the 3-year rule). | https://betakit.com/shopify-claims-best-conversion-rates-among-checkout-solutions-on-the-market/ | 2023 |
+
 ### So what
 - Moving platform doesn’t cost rankings by itself. Missing redirects, changed URLs and lost page content do, and Shopify says some short dip is normal.
 - Changing your domain at the same time is the riskier move: one study of 892 domain migrations found an average of 523 days to recover traffic (SEJ, 2025). Keep the domain if you can.
@@ -58,18 +65,21 @@ No request from Ramit. Picked by the weekly run on 2026-11-16: no new Desk reque
 - Risk: The SEJ numbers are about domain changes, not platform moves. The copy must say so plainly or it overstates the danger.
 
 ## Decisions
-- Angle:
-- Must include:
-- Must avoid:
-- CTA:
-- Make (final):
-- Decided on:
+- Angle: Ramit in chat, 2026-12-08: “why and who should move to shopify”. Written as a new angle A, with the rankings research as one section. First draft (“Should you move? Maybe not.”) turned around the same day after Ramit’s note: “we should take more of people to shopify, this will do opposite”. Now argues for moving, with one short “when to wait” caveat.
+- Must include: why and who should move; rankings as reassurance; one honest caveat only
+- Must avoid: seasonal hooks (Instagram grid posts stay evergreen, Ramit 2026-12-08)
+- CTA: Book a $99 video audit
+- Make (final): Article, LinkedIn post, IG carousel
+- Decided on: 2026-12-08
 
 ## Photos
 | File | Source | Photographer | Page |
 |---|---|---|---|
+| cover.jpg (LinkedIn graphic) | Unsplash | kevin turcios | https://unsplash.com/photos/man-in-black-hoodie-using-macbook-aFJV58vjgx8 |
+| maintenance.jpg (slide 3) | Unsplash | Sujin c | https://unsplash.com/photos/person-at-desk-with-papers-QJrgVKyRT4A |
+| stock.jpg (slide 4) | Unsplash | Barnaby Woodrow | https://unsplash.com/photos/PwvXZp6V_qM |
 
 ## SEO (articles only)
-- Target keyword: move to Shopify without losing SEO
-- Meta description: (written at drafting)
-- Slug: (written at drafting)
+- Target keyword: move to Shopify
+- Meta description: Four signs it’s time to move to Shopify, and how to move without losing your Google rankings. Plain advice from a senior Shopify studio.
+- Slug: signs-its-time-to-move-to-shopify
