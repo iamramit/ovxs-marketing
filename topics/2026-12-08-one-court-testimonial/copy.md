@@ -1,4 +1,4 @@
-# One Court Studio testimonial
+# One Kourt Studio testimonial
 
 Video: `one-court-testimonial-4x5.mp4` (38s, 4:5, captions burned in). Every fact below comes from Kimberly's recording. No dates or timeframes.
 
@@ -9,7 +9,7 @@ Before we designed a single page for a wine and spirits boutique, we went and le
 
 It's the step most store builds skip.
 
-Kimberly founded One Court Studio, a wine and spirits boutique. She needed a Shopify store that felt like her shop, not a template with bottles dropped in.
+Kimberly founded One Kourt Studio, a wine and spirits boutique. She needed a Shopify store that felt like her shop, not a template with bottles dropped in.
 
 So we started with questions, not layouts:
 → how the industry actually runs
@@ -36,7 +36,7 @@ Link in comments.
 
 We love hearing this from a client.
 
-Kimberly runs One Court Studio, a wine and spirits boutique. Before we built her Shopify store, we took the time to understand how her industry works.
+Kimberly runs One Kourt Studio, a wine and spirits boutique. Before we built her Shopify store, we took the time to understand how her industry works.
 
 Her verdict: "I cannot be happier with the site. It is a wonderful representation of me and the business."
 
@@ -50,7 +50,7 @@ Want an honest look at yours? Book a $99 video audit: <site>/pages/request-audit
 
 Homework first. Then the build.
 
-Before we designed One Court Studio's Shopify store, we learned how the wine and spirits trade works.
+Before we designed One Kourt Studio's Shopify store, we learned how the wine and spirits trade works.
 
 The result, in Kimberly's words: "a wonderful representation of me and the business."
 
