@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brief — Studio OVXS intro video</title>
+<meta name="claude:search" content="A content preview for a Studio OVXS intro video presented on camera. Tabs show a timed teleprompter script with on-screen notes and a shot list, the timed captions file with a copy button, and the LinkedIn and Instagram captions. Teal brand styling with a serif headline.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"IvyPresto Display";font-weight:700;font-display:swap;src:url(fonts/ivy-presto-display.woff2) format("woff2"),url(../../brand/ivy-presto-display.woff2) format("woff2")}
+@font-face{font-family:"Elza Condensed";font-weight:900;font-display:swap;src:url(fonts/elza-condensed-black.woff2) format("woff2"),url(../../brand/elza-condensed-black.woff2) format("woff2")}
+:root{
+  --primary:#1B6A63;--on-primary:#FFFFFF;--container:#CDEBE5;--surface:#F6FAF8;--on-surface:#161D1C;
+  --muted:#4A5754;--dark:#0F2F2C;--outline:#BFC9C6;--card:#FFFFFF;--accent:#7FC8BC;
+  --serif:"IvyPresto Display",Georgia,serif;--label:"Elza Condensed","Arial Narrow",sans-serif;--sans:Inter,system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--surface:#0E1514;--on-surface:#E3EAE8;--muted:#A9B6B3;--card:#16201E;--outline:#3A4744}}
+:root[data-theme="dark"]{--surface:#0E1514;--on-surface:#E3EAE8;--muted:#A9B6B3;--card:#16201E;--outline:#3A4744}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--surface);color:var(--on-surface);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:1200px;margin:0 auto;padding:40px 24px 80px}
+.eyebrow{font:700 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--primary)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .eyebrow{color:var(--accent)}}
+h1.title{font:700 clamp(40px,7vw,76px)/1 var(--serif);letter-spacing:-.02em;margin:14px 0 26px}
+em.p{font-style:italic;text-decoration:underline wavy var(--primary);text-decoration-thickness:2px;text-underline-offset:.18em}
+.lede{color:var(--muted);max-width:640px;margin:0 0 28px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 32px}
+.tabs a{font:900 15px/1 var(--label);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:12px 20px;border-radius:999px;border:1.5px solid var(--primary);color:var(--primary)}
+.tabs a[aria-selected="true"]{background:var(--primary);color:var(--on-primary)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tabs a:not([aria-selected="true"]){color:var(--accent);border-color:var(--accent)}}
+.panel{display:none}.panel.on{display:block}
+.h3{font:700 13px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.card{background:var(--card);border:1px solid var(--outline);border-radius:28px;padding:24px}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:start}
+@media (max-width:820px){.two{grid-template-columns:1fr}.wrap{padding:28px 16px 64px}}
+.li-head{display:flex;gap:12px;align-items:center;margin-bottom:16px}
+.av{width:48px;height:48px;border-radius:50%;background:var(--primary);color:#fff;display:grid;place-items:center;font:900 18px var(--label);letter-spacing:.04em}
+.li-head b{display:block;font-weight:600}.li-head span{font-size:13px;color:var(--muted)}
+.post{white-space:pre-wrap;font-size:15px;line-height:1.55}
+.tag{color:var(--primary);font-weight:600}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tag{color:var(--accent)}}
+.small{border-radius:16px;padding:16px 18px;font-size:14px;margin-top:20px;background:var(--card);border:1px solid var(--outline)}
+.small a{color:inherit;word-break:break-all}
+.frame{width:100%;aspect-ratio:4/5;position:relative;overflow:hidden;border-radius:16px;box-shadow:0 1px 0 var(--outline)}
+.frame>.board{position:absolute;top:0;left:0;transform-origin:0 0}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media (max-width:820px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cap{white-space:pre-wrap;margin-top:28px}
+.email{max-width:600px;margin:0 auto;background:var(--card);border:1px solid var(--outline);border-radius:28px;overflow:hidden}
+.email .meta{padding:18px 28px;border-bottom:1px solid var(--outline);font-size:14px}
+.email .meta div+div{color:var(--muted)}
+.email .body{padding:28px}
+.email ol{padding-left:20px}.email li{margin:6px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--primary);color:#fff;text-decoration:none;font:900 16px/1 var(--label);letter-spacing:.06em;text-transform:uppercase;padding:16px 26px;border-radius:999px}
+.article{max-width:680px;margin:0 auto}
+.article h2.t{font:700 clamp(32px,5vw,48px)/1.04 var(--serif);letter-spacing:-.02em;margin:0 0 14px}
+.article .dek{font-style:italic;font-size:19px;color:var(--muted);margin:0 0 28px}
+.article p,.article li{font-size:17px;line-height:1.6}
+.article h3{font:700 28px/1.1 var(--serif);letter-spacing:-.02em;margin:36px 0 10px}
+.article a{color:var(--primary)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .article a{color:var(--accent)}}
+.seo{margin-top:36px;border-radius:16px;padding:18px 20px;background:var(--card);border:1px solid var(--outline);font-size:14px}
+.seo div{margin:4px 0}
+
+.board{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:var(--sans);display:flex;flex-direction:column}
+.board .ph{flex:0 0 46%;background-size:cover;background-position:center}
+#li-graphic .ph,#fb-graphic .ph{flex-basis:54%}
+.board .pn{flex:1;padding:60px 80px 0;display:flex;flex-direction:column;position:relative}
+.board.full .pn{padding:0 80px 140px;justify-content:center}
+.board.ph-on .hd{font-size:84px;max-width:740px}
+.board .ey{font:700 26px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;margin-bottom:28px}
+.board .hd{font:700 96px/1 var(--serif);letter-spacing:-.02em;margin:0;max-width:800px}
+.board.full .hd{font-size:118px}
+.board .hd em{font-style:italic;text-decoration:underline wavy;text-decoration-thickness:4px;text-underline-offset:.16em}
+.board .sb{font:500 34px/1.38 var(--sans);margin-top:34px;max-width:880px}
+.board .src{font:500 22px/1 var(--sans);margin-top:18px;opacity:.8}
+.board .badge{position:absolute;top:56px;right:80px;width:112px;height:112px;border-radius:50%;display:grid;place-items:center;font:900 46px/1 var(--label);letter-spacing:.02em}
+.board.ph-on .badge{top:calc(46% + 48px)}
+#li-graphic.ph-on .hd,#fb-graphic.ph-on .hd{font-size:96px}
+.board .ft{position:absolute;left:80px;right:80px;bottom:56px;display:flex;justify-content:space-between;align-items:center;font:600 22px/1 var(--sans);letter-spacing:.04em}
+.board .ft img{height:46px}
+.board .cta{display:inline-flex;align-self:flex-start;gap:14px;margin-top:44px;padding:28px 44px;border-radius:999px;font:900 34px/1 var(--label);letter-spacing:.06em;text-transform:uppercase}
+.bg-primary{background:var(--primary);color:#fff}.bg-primary .hd em{text-decoration-color:var(--accent)}.bg-primary .ey{color:var(--container)}.bg-primary .badge{background:#fff;color:var(--primary)}.bg-primary .cta{background:#fff;color:var(--primary)}
+.bg-dark{background:#0F2F2C;color:#fff}.bg-dark .hd em{text-decoration-color:var(--accent)}.bg-dark .ey{color:var(--accent)}.bg-dark .badge{background:var(--accent);color:#0F2F2C}.bg-dark .cta{background:var(--container);color:#0F2F2C}
+.bg-surface{background:#F6FAF8;color:#161D1C}.bg-surface .hd em{text-decoration-color:var(--primary)}.bg-surface .ey{color:var(--primary)}.bg-surface .badge{background:var(--primary);color:#fff}
+.bg-container{background:#CDEBE5;color:#161D1C}.bg-container .hd em{text-decoration-color:var(--primary)}.bg-container .ey{color:#14534D}.bg-container .badge{background:#0F2F2C;color:#fff}
+
+body.export{background:#fff;overflow:hidden}
+body.export .board{transform:none!important}
+.vid ol{padding-left:20px}
+.board .stat{font:700 300px/.86 var(--serif);letter-spacing:-.05em;margin:0 0 24px}
+.board.lay-type .hd{font-size:132px;max-width:920px}.board.lay-stat .hd{font-size:72px}
+.board.lay-quote .hd{font-style:italic;font-size:86px}.board.lay-quote .hd::before{content:"\201C";display:block;font-size:240px;line-height:.62}
+.board.lay-split{flex-direction:row}.board.lay-split .ph{flex:0 0 46%;height:100%}.board.lay-split .pn{padding:96px 64px 160px;justify-content:center}
+.board.lay-split .ft{left:calc(46% + 64px)}.board.lay-split .badge{top:56px!important;right:56px}.board.lay-split .hd{font-size:80px}
+.tp{width:100%;border-collapse:collapse;font-size:16px}.tp td{padding:14px 12px;border-top:1px solid var(--outline);vertical-align:top}
+.tp td.t{white-space:nowrap;font:600 14px/1.5 var(--sans);color:var(--primary)}.tp td.l{font:700 22px/1.3 var(--serif);letter-spacing:-.01em}.tp td.o{color:var(--muted);font-size:14px;width:30%}
+@media (max-width:700px){.tp td.o{display:none}.tp td.l{font-size:19px}}
+pre.srt{white-space:pre-wrap;font:14px/1.5 ui-monospace,Menlo,monospace;margin:0}
+.copy{font:900 14px/1 var(--label);letter-spacing:.06em;text-transform:uppercase;background:var(--primary);color:#fff;border:0;border-radius:999px;padding:12px 18px;cursor:pointer;margin-bottom:14px;min-height:44px}
+.vid li{margin:8px 0}
+</style>
+
+</head>
+<body>
+<main class="wrap" id="app"><div class="eyebrow">Behind the studio · Everyone · LinkedIn video and IG Reel</div><h1 class="title">Your store can look great. <em class="p">Still lose customers.</em></h1><p class="lede">About 65 seconds, read to camera. Swap [Name] for her first name before recording.</p><nav class="tabs" role="tablist"><a href="#script" role="tab" data-t="script">Teleprompter</a><a href="#captions" role="tab" data-t="captions">Captions file</a><a href="#posts" role="tab" data-t="posts">Post captions</a></nav>
+<section class="panel" id="p-script"><div class="two"><div class="card"><div class="h3">Script</div><table class="tp"><tbody><tr><td class="t">0:00 – 0:04</td><td class="l">Your store can look great… and still lose customers.</td><td class="o">Her, close, to camera</td></tr><tr><td class="t">0:04 – 0:07</td><td class="l">I’m [Name], from Studio OVXS.</td><td class="o">Name lower-third: “[Name] · Studio OVXS”</td></tr><tr><td class="t">0:07 – 0:12</td><td class="l">We’re a small, senior Shopify studio — led by a founder with more than ten years on Shopify.</td><td class="o"></td></tr><tr><td class="t">0:12 – 0:17</td><td class="l">We design and build Shopify stores, move businesses to Shopify, and stay on after launch.</td><td class="o">Screen recording: a storefront on a phone</td></tr><tr><td class="t">0:17 – 0:22</td><td class="l">The people you talk to are the people who do the work. No sales team. No ticket queue.</td><td class="o"></td></tr><tr><td class="t">0:22 – 0:26</td><td class="l">One rule sits above everything we do. Business first. Design second.</td><td class="o">Text: “Business first. Design second.”</td></tr><tr><td class="t">0:26 – 0:32</td><td class="l">If a small fix or an app will do the job, we’ll tell you — even when that’s less work for us.</td><td class="o"></td></tr><tr><td class="t">0:32 – 0:36</td><td class="l">So where do you start? With a $99 video audit.</td><td class="o">Text: “Video audit · $99”</td></tr><tr><td class="t">0:36 – 0:41</td><td class="l">We record a 10 to 15 minute walkthrough of your store.</td><td class="o">Screen recording: scrolling a product page</td></tr><tr><td class="t">0:41 – 0:46</td><td class="l">What’s working, what’s costing you sales, and three fixes — ranked.</td><td class="o">Text: “3 ranked fixes”</td></tr><tr><td class="t">0:46 – 0:51</td><td class="l">No logins. No call. It’s with you within 3 working days.</td><td class="o"></td></tr><tr><td class="t">0:51 – 0:57</td><td class="l">And if you start a project with us within 60 days, the $99 comes off in full.</td><td class="o"></td></tr><tr><td class="t">0:57 – 1:02</td><td class="l">The link is below. Send us your store, and we’ll show you what we’d fix first.</td><td class="o"></td></tr><tr><td class="t">1:02 – 1:05</td><td class="l">I’m [Name], from Studio OVXS. Talk soon.</td><td class="o">End card: logo, “Book a $99 video audit →”</td></tr></tbody></table><div class="small"><b>Reading notes</b><ul><li>Pause at the “…” and the “—”. Each table row is one breath.</li><li>Keep it conversational. If a line feels stiff, say it in her own words, as long as the audit details stay exact: 10–15 minutes, 3 ranked fixes, no logins, no call, 3 working days, credited in full within 60 days.</li></ul></div></div><div class="card vid"><div class="h3">Shot list</div><ol><li><b>0:00</b> Her to camera, chest up, eye level. Daylight from a window to the side, a plain wall or shelves behind. No location clues (no city views, flags or local landmarks).</li><li><b>0:04</b> Same shot with a name lower-third.</li><li><b>0:12</b> Screen recording: a Shopify storefront on a phone, slow scroll.</li><li><b>0:22</b> Back to camera. On-screen text: “Business first. Design second.”</li><li><b>0:36</b> Screen recording: a product page scrolling, with a cursor pointing at a few spots, like an audit.</li><li><b>0:41</b> On-screen text: “3 ranked fixes”.</li><li><b>1:02</b> End card: OVXS logo, “Book a $99 video audit →”, “link in bio” for Instagram.</li></ol><div class="h3" style="margin-top:24px">Recording tips</div><ul><li>Shoot vertical 9:16 on the phone’s back camera at 4K, at eye level on a tripod. That crops cleanly to 4:5 for LinkedIn.</li><li>A clip-on mic makes more difference than the camera does.</li><li>Read off a teleprompter app on a second phone or tablet placed just under the lens, so she looks at the camera.</li><li>Record each table row as its own take if that’s easier. They cut together cleanly.</li></ul></div></div></section>
+<section class="panel" id="p-captions"><div class="card"><div class="h3">captions.srt</div><p style="margin-top:0">Copy it into a file named <b>captions.srt</b>, or load it from the repo, then nudge the timings to the real take in CapCut, Premiere or the LinkedIn uploader.</p><button class="copy" data-c="srt">Copy captions</button><pre class="srt" id="srt">1
+00:00:00,000 --&gt; 00:00:04,000
+Your store can look great…
+and still lose customers.
+
+2
+00:00:04,000 --&gt; 00:00:07,000
+I’m [Name], from Studio OVXS.
+
+3
+00:00:07,000 --&gt; 00:00:12,000
+We’re a small, senior Shopify studio —
+led by a founder with 10+ years on Shopify.
+
+4
+00:00:12,000 --&gt; 00:00:17,000
+We design and build Shopify stores,
+move businesses to Shopify, and stay on after launch.
+
+5
+00:00:17,000 --&gt; 00:00:22,000
+The people you talk to are the people who do the work.
+No sales team. No ticket queue.
+
+6
+00:00:22,000 --&gt; 00:00:26,000
+One rule sits above everything we do.
+Business first. Design second.
+
+7
+00:00:26,000 --&gt; 00:00:32,000
+If a small fix or an app will do the job, we’ll tell you —
+even when that’s less work for us.
+
+8
+00:00:32,000 --&gt; 00:00:36,000
+So where do you start?
+With a $99 video audit.
+
+9
+00:00:36,000 --&gt; 00:00:41,000
+We record a 10–15 minute
+walkthrough of your store.
+
+10
+00:00:41,000 --&gt; 00:00:46,000
+What’s working, what’s costing you sales,
+and three fixes — ranked.
+
+11
+00:00:46,000 --&gt; 00:00:51,000
+No logins. No call.
+It’s with you within 3 working days.
+
+12
+00:00:51,000 --&gt; 00:00:57,000
+And if you start a project with us within 60 days,
+the $99 comes off in full.
+
+13
+00:00:57,000 --&gt; 00:01:02,000
+The link is below. Send us your store,
+and we’ll show you what we’d fix first.
+
+14
+00:01:02,000 --&gt; 00:01:05,000
+I’m [Name], from Studio OVXS. Talk soon.
+</pre></div></section>
+<section class="panel" id="p-posts"><div class="two"><div class="card"><div class="li-head"><div class="av">OV</div><div><b>Studio OVXS</b><span>LinkedIn · with the video</span></div></div><div class="post">Your store can look great and still lose customers.
+
+That’s the problem we fix at Studio OVXS.
+
+We’re a small, senior Shopify studio, led by a founder with 10+ years on Shopify.
+→ We design and build Shopify stores
+→ We move businesses to Shopify
+→ We stay on after launch
+
+The people you talk to are the people who do the work.
+
+Not sure where to start? Book a $99 video audit. A 10–15 minute recorded walkthrough of your store, with three ranked fixes. No logins, no call.
+
+Link in comments.
+
+#Shopify #Ecommerce #ShopifyStore</div><div class="small"><b>First comment:</b> The $99 video audit: <a href="https://ovxs.studio/pages/request-audit">https://ovxs.studio/pages/request-audit</a></div></div><div class="card"><div class="li-head"><div class="av">OV</div><div><b>studio_ovxs</b><span>Instagram Reel · pin to profile</span></div></div><div class="post">Your store can look great and still lose customers.
+
+We’re Studio OVXS, a small, senior Shopify studio.
+We design, build and move stores to Shopify.
+And we tell you the honest answer, even when it’s less work for us.
+
+Start with a $99 video audit: a recorded walkthrough of your store and three ranked fixes. Link in bio.
+
+#Shopify #ShopifyStore #Ecommerce #SmallBusiness</div></div></div></section>
+</main>
+<script>{
+const show=()=>{const t=(location.hash.slice(1)||"script");const ok=document.getElementById("p-"+t)?t:"script";
+document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("on",p.id==="p-"+ok));
+document.querySelectorAll(".tabs a").forEach(a=>a.setAttribute("aria-selected",a.dataset.t===ok));};
+addEventListener("hashchange",show);show();
+document.querySelectorAll(".copy").forEach(b=>b.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.c).textContent);b.textContent="Copied";}catch(e){b.textContent="Select and copy below";}setTimeout(()=>b.textContent="Copy captions",2000);}));
+}</script>
+</body>
+</html>
