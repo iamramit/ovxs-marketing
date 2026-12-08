@@ -26,7 +26,7 @@ How we work: the $99 video audit, fixed prices, senior people only, no ticket qu
 
 ## 5. Founder POV
 Ramit's opinions and lessons, written in first person for his personal LinkedIn.
-- Example topics: ten years on Shopify, mistakes we made, what AI changes for small stores, saying no to projects.
+- Example topics: our founder's ten years on Shopify, mistakes we made, what AI changes for small stores, saying no to projects.
 - Best formats: LinkedIn post (personal), video.
 
 ## Audiences

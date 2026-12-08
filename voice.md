@@ -4,7 +4,7 @@ Every piece of OVXS content follows this file. When Ramit corrects a draft and t
 
 ## Who we are
 
-Studio OVXS is a small, senior, Shopify-first studio with more than ten years on Shopify. We design, build and look after Shopify stores, move businesses to Shopify, and stay on as a long-term partner. Senior people do the work, not a sales team.
+Studio OVXS is a new, small, Shopify-first studio led by a founder with more than ten years on Shopify. We design, build and look after Shopify stores, move businesses to Shopify, and stay on as a long-term partner. Senior people do the work, not a sales team.
 
 ## Who we write for
 
@@ -101,3 +101,4 @@ Never invent clients, numbers or outcomes. Stock photos never pose as clients or
 ## Learned rules
 
 - Lead with the business problem, then design. Design is "the last 20%". (Brief 1)
+- The 10+ years on Shopify are the founder's, not the studio's. Studio OVXS is new. Write "led by a founder with 10+ years on Shopify" or "our founder has 10+ years on Shopify", never "the studio has 10+ years" or "we've been doing it for ten years". (Hiring post, 2026-11-30)

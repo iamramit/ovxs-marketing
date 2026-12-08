@@ -1,6 +1,6 @@
 # Job post · Business development and marketing partner (commission)
 
-Where to post: LinkedIn Jobs, Wellfound (as "Commission / contract"), Upwork (as a commission-based contract). Swap in the apply form link (being built on the studio site) before posting.
+Where to post: LinkedIn Jobs, Wellfound (as "Commission / contract"), Upwork (as a commission-based contract). Apply link: https://studio.ovxsbusiness.solutions/pages/business-development-partner
 
 ---
 
@@ -10,19 +10,19 @@ Business development partner — Shopify studio (commission-based, remote)
 
 ## Short version (LinkedIn post, Wellfound summary)
 
-Studio OVXS is a small, senior Shopify studio with 10+ years on Shopify. We design, build and look after Shopify stores, move businesses to Shopify, and stay on as a long-term partner.
+Studio OVXS is a new, senior Shopify studio, led by a founder with 10+ years on Shopify. We design, build and look after Shopify stores, move businesses to Shopify, and stay on as a long-term partner.
 
 We're looking for someone who already knows how to build relationships and bring in work. You find the businesses that need a better store. We do the work and support you on calls.
 
 This is commission-only to start. Rates go from 12% to 20% of each project, plus 5% of recurring services for 12 months. Your rate grows as you close more on your own.
 
-Interested? Apply through the short form at [apply form link]. Tell us who you already know and how you’d find our first few clients. Remote, US time zones.
+Interested? Apply through the short form at https://studio.ovxsbusiness.solutions/pages/business-development-partner. Tell us who you already know and how you’d find our first few clients. Remote, US time zones.
 
 ## Full description
 
 ### About us
 
-Studio OVXS is a small, senior, Shopify-first studio. Senior people do the work, not a sales team. Our published prices start at $1,500 for a move to Shopify, $3,000 for a launch and $6,500 for a growth build, with monthly care plans after launch. Most of our clients stay on with us.
+Studio OVXS is a new, Shopify-first studio. Our founder has 10+ years on Shopify, and senior people do the work, not a sales team. Our published prices start at $1,500 for a move to Shopify, $3,000 for a launch and $6,500 for a growth build, with monthly care plans after launch. Most of our clients stay on with us.
 
 ### The role
 
@@ -81,4 +81,4 @@ This is commission-only to start. Income can be slow in the first weeks, so it s
 
 - Location: Remote · US time zones. Studio OVXS is a Wyoming company, and our clients are mostly in the US.
 - Type: Commission-based, part-time or flexible
-- To apply: fill in the short form at [apply form link on the studio site]. Tell us your background, who you already know, and how you'd find our first three clients.
+- To apply: fill in the short form at https://studio.ovxsbusiness.solutions/pages/business-development-partner. Tell us your background, who you already know, and how you'd find our first three clients.
