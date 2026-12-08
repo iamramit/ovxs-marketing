@@ -1,5 +1,5 @@
 # Why I talk founders out of projects
-Pillar: Founder POV · Audience: Everyone · Make: LinkedIn post, LinkedIn video · CTA: Book a $99 video audit · Status: review
+Pillar: Founder POV · Audience: Everyone · Make: LinkedIn post, Facebook post, IG carousel, Newsletter, Article, LinkedIn video · CTA: Book a $99 video audit · Status: review
 
 ## Raw input
 None. Picked by the weekly run on 2026-11-30: no new Desk requests, Ovi logs not checked, and Founder POV is the only pillar not used in the last two weeks of `tracker.csv` (last used 2026-11-12). Topic taken from the pillar's example list ("saying no to projects"). Make follows the pillar's best formats (personal LinkedIn post + video) instead of the LinkedIn post + Article default.
@@ -60,12 +60,18 @@ None. Picked by the weekly run on 2026-11-30: no new Desk requests, Ovi logs not
 - Must include: each “no” paired with the cheaper alternative (from the angle’s risk note)
 - Must avoid: invented clients; the call is told as a pattern (“a call I get most months”)
 - CTA: Book a $99 video audit
-- Make (final): LinkedIn post, LinkedIn video
+- Make (final): LinkedIn post, Facebook post, IG carousel, Newsletter, Article, LinkedIn video (four formats ticked on the Desk 2026-12-08)
 - Decided on: 2026-11-30 (Desk)
 - 2026-11-30 (daily run): drafted LinkedIn post (220 words) and LinkedIn video script (about 75 seconds), first person for Ramit’s personal LinkedIn. Stat used: Baymard, up to 35% lift from checkout changes alone (sourced). Graphic: Evergreen, dark panel, “Three projects I’ll turn down.” First photo pick (a planner with Asian-script dates, dark) rejected as a possible location hint; replaced. In review.
+- 2026-12-08 (daily run): Facebook post, IG carousel, Newsletter and Article were ticked on the Desk after drafting. Written from the LinkedIn post, same angle, first person as Ramit (Facebook signed “— Ramit, founder, Studio OVXS”). Carousel: 7 slides, Evergreen, type-only cover (the previous carousel had a photo cover in Coastline). Article ~880 words, keyword “Shopify redesign”, links the Speed, SEO & Conversion service page; vcita stat used with the marketing-agency caveat. Existing LinkedIn graphic and drafts unchanged. Still in review.
+- 2026-12-08 (daily run, evening): scheme changed to Poster on the Desk. Re-rendered the LinkedIn graphic and all 7 slides as PNGs in Poster with the Desk looks and order, uploaded them in place of the helper JPEGs, photo_sync cleared. Photos unchanged. Still in review.
 
 ## Photos
 | File | Source | Photographer | Page |
 |---|---|---|---|
 | assets/li-cover.jpg (LinkedIn graphic) | Unsplash | Miom _0326 | https://unsplash.com/photos/S5qVEhukVH0 |
 | Desk backups (not downloaded) | Unsplash | Andrii Solok (t6vwJ1WBH8g), Annie Spratt (nXIXGGuNadw) | — |
+| assets/checkout.jpg (slide 3) | Unsplash | charlesdeluvio | https://unsplash.com/photos/6OF-Ly-5oJY |
+| assets/running.jpg (slide 5) | Unsplash | Alexander Mass | https://unsplash.com/photos/HVsYPecRjdw |
+| Slide 3 Desk backups (not downloaded) | Unsplash | charlesdeluvio (p0Sn8X2htRs), David Dvořáček (QiPe0UpC0_U) | — |
+| Slide 5 Desk backups (not downloaded) | Unsplash | FOTOGRAFÍA EDITORIAL (CRIfN8mAbss), Cabri Caldwell (CXj2uFlySyI) | — |

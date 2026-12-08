@@ -54,6 +54,14 @@ nav { display: flex; flex-wrap: wrap; gap: 8px; }
 .list { display: grid; gap: 18px; }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 22px; display: grid; gap: 16px; min-width: 0; }
 .card-head { display: grid; gap: 6px; }
+.card.foldable > .card-head { cursor: pointer; padding-right: 92px; position: relative; }
+.card-toggle { position: absolute; top: -2px; right: 0; font: 900 12.5px/1 var(--label); letter-spacing: .06em; text-transform: uppercase; padding: 9px 12px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--primary); cursor: pointer; display: inline-flex; gap: 6px; align-items: center; }
+.card-toggle::after { content: ""; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform .2s; }
+.card-toggle[aria-expanded="true"]::after { transform: translateY(2px) rotate(225deg); }
+.card.folded { gap: 0; padding-block: 16px; }
+.card.folded > .card-body { display: none; }
+.card-body { display: grid; gap: 16px; min-width: 0; }
+.fold-bar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; margin-top: -14px; }
 .meta { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; color: var(--muted); font-size: 13px; }
 .pill { font: 700 11px/1 var(--body); letter-spacing: .1em; text-transform: uppercase; padding: 6px 9px; border-radius: 999px; background: var(--surface-2); color: var(--ink); white-space: nowrap; }
 .pill.you { background: var(--warn-soft); color: var(--warn); }
@@ -186,6 +194,7 @@ textarea:focus, input:focus, select:focus, button:focus-visible, .tab:focus-visi
     <button class="tab" role="tab" id="tab-posted" data-view="posted" aria-selected="false">Posted <span class="count" id="c-posted">0</span></button>
     <button class="tab" role="tab" id="tab-new" data-view="new" aria-selected="false">New topic</button>
   </nav>
+  <div class="fold-bar" id="fold-bar"><button class="btn quiet sm" type="button" data-fold="open">Expand all</button><button class="btn quiet sm" type="button" data-fold="close">Collapse all</button></div>
 
   <div id="notice" hidden></div>
 
@@ -1567,6 +1576,40 @@ Reply with only the finished text, nothing before or after it.`;
 
   function empty(title, body) { return `<div class="empty"><strong>${esc(title)}</strong><span>${esc(body)}</span></div>`; }
 
+  // ---- Accordion: cards fold to their header; the open ones are remembered on this device.
+  const unfolded = (() => { try { return new Set(JSON.parse(localStorage.getItem("ovxs-desk-open") || "[]")); } catch (e) { return new Set(); } })();
+  const saveFolds = () => { try { localStorage.setItem("ovxs-desk-open", JSON.stringify([...unfolded].slice(-200))); } catch (e) {} };
+  function foldCards() {
+    for (const card of document.querySelectorAll(".list .card[data-id]")) {
+      const head = card.querySelector(":scope > .card-head");
+      if (!head || card.classList.contains("foldable")) continue;
+      const rest = [...card.children].filter((c) => c !== head);
+      if (!rest.length) continue;
+      const body = document.createElement("div");
+      body.className = "card-body";
+      rest.forEach((c) => body.appendChild(c));
+      card.appendChild(body);
+      card.classList.add("foldable");
+      const key = card.dataset.id;
+      const open = unfolded.has(key) || body.contains(document.activeElement);
+      card.classList.toggle("folded", !open);
+      const t = document.createElement("button");
+      t.type = "button";
+      t.className = "card-toggle";
+      t.dataset.toggle = key;
+      t.setAttribute("aria-expanded", String(open));
+      t.textContent = open ? "Hide" : "Show";
+      head.appendChild(t);
+    }
+  }
+  function setFold(card, open) {
+    const key = card.dataset.id;
+    open ? unfolded.add(key) : unfolded.delete(key);
+    card.classList.toggle("folded", !open);
+    const t = card.querySelector(":scope > .card-head .card-toggle");
+    if (t) { t.setAttribute("aria-expanded", String(open)); t.textContent = open ? "Hide" : "Show"; }
+  }
+
   function render() {
     const keepFocus = document.activeElement && document.activeElement.id;
     const caret = document.activeElement && "selectionStart" in document.activeElement ? [document.activeElement.selectionStart, document.activeElement.selectionEnd] : null;
@@ -1610,6 +1653,7 @@ Reply with only the finished text, nothing before or after it.`;
     $("#sched-help").textContent = SCHED_HELP[scheduling];
     $("#tab-scheduled").hidden = scheduling === "off" && !scheduled.length;
     if ($("#tab-scheduled").hidden && view === "scheduled") setView("needs");
+    foldCards();
     if (keepFocus) {
       const el = document.getElementById(keepFocus);
       if (el) { el.focus({ preventScroll: true }); if (caret && "setSelectionRange" in el) { try { el.setSelectionRange(caret[0], caret[1]); } catch (e) {} } }
@@ -1617,6 +1661,20 @@ Reply with only the finished text, nothing before or after it.`;
   }
 
   document.addEventListener("click", (e) => {
+    const fb = e.target.closest("button[data-fold]");
+    if (fb) {
+      const open = fb.dataset.fold === "open";
+      document.querySelectorAll(`#view-${view} .card.foldable`).forEach((c) => setFold(c, open));
+      saveFolds();
+      return;
+    }
+    const head = e.target.closest(".card.foldable > .card-head");
+    if (head && (e.target.closest(".card-toggle") || !e.target.closest("a, button, input, select, textarea, label"))) {
+      const card = head.parentElement;
+      setFold(card, card.classList.contains("folded"));
+      saveFolds();
+      return;
+    }
     const tab = e.target.closest(".tab");
     if (tab) { setView(tab.dataset.view); return; }
     const seg = e.target.closest(".seg");
@@ -1832,6 +1890,7 @@ Reply with only the finished text, nothing before or after it.`;
       const b = briefs.find((x) => x.id === r.brief_id);
       if (!b) return;
       opened.add(b.id);
+      unfolded.add(b.id); saveFolds();
       setView(viewOf(b));
       render();
       const card = document.querySelector(`.card[data-id="${CSS.escape(r.brief_id)}"]`);
