@@ -64,6 +64,7 @@ None. Picked by the weekly run on 2026-11-30: no new Desk requests, Ovi logs not
 - Decided on: 2026-11-30 (Desk)
 - 2026-11-30 (daily run): drafted LinkedIn post (220 words) and LinkedIn video script (about 75 seconds), first person for Ramit’s personal LinkedIn. Stat used: Baymard, up to 35% lift from checkout changes alone (sourced). Graphic: Evergreen, dark panel, “Three projects I’ll turn down.” First photo pick (a planner with Asian-script dates, dark) rejected as a possible location hint; replaced. In review.
 - 2026-12-08 (daily run): Facebook post, IG carousel, Newsletter and Article were ticked on the Desk after drafting. Written from the LinkedIn post, same angle, first person as Ramit (Facebook signed “— Ramit, founder, Studio OVXS”). Carousel: 7 slides, Evergreen, type-only cover (the previous carousel had a photo cover in Coastline). Article ~880 words, keyword “Shopify redesign”, links the Speed, SEO & Conversion service page; vcita stat used with the marketing-agency caveat. Existing LinkedIn graphic and drafts unchanged. Still in review.
+- 2026-12-08 (daily run, evening): scheme changed to Poster on the Desk. Re-rendered the LinkedIn graphic and all 7 slides as PNGs in Poster with the Desk looks and order, uploaded them in place of the helper JPEGs, photo_sync cleared. Photos unchanged. Still in review.
 
 ## Photos
 | File | Source | Photographer | Page |
