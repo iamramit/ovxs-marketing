@@ -71,6 +71,7 @@ No request from Ramit. Picked by the weekly run on 2026-11-16: no new Desk reque
 - CTA: Book a $99 video audit
 - Make (final): Article, LinkedIn post, IG carousel
 - Decided on: 2026-12-08
+- Facebook post and Newsletter added by Ramit on the Desk (Write now, 2026-12-08). Synced to copy.md and the preview in the daily run, kept as written; Facebook apostrophes made curly.
 
 ## Photos
 | File | Source | Photographer | Page |

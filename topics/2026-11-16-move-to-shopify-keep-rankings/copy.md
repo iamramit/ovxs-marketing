@@ -30,6 +30,22 @@ Link in comments.
 
 **First comment:** The $99 video audit: https://ovxs.studio/pages/request-audit · Moving to Shopify: https://ovxs.studio/pages/service/platform-migrations
 
+## Facebook post
+
+Written on the Desk (Write now, 2026-12-08). Kept as written; apostrophes made curly.
+
+If your store takes more work to keep running than to sell from, it’s time to move to Shopify.
+
+A founder on WooCommerce told us their Monday starts with plugin updates. One broke checkout last month. Another slowed every product page.
+
+Sound familiar? Maybe your checkout runs on plugins. Maybe you’ve outgrown your builder. Maybe you’re counting stock in more than one place.
+
+The fear that stops most people is losing their Google rankings. A move doesn’t cost them by itself. Missing redirects and lost page content do. Redirect every old URL, keep what already ranks, and your rankings move with you.
+
+Moving to Shopify starts from $1,500. Not sure yet? Our $99 video audit gives you a recorded walkthrough and three ranked fixes: ovxs.studio/pages/request-audit
+
+What’s the one job on your store you’d love to stop doing?
+
 ## IG carousel
 
 Scheme: Coastline. 7 slides. Type-only cover (the last carousel opened on a photo).
@@ -55,6 +71,29 @@ And your Google rankings? They move with you when every old URL is redirected an
 Thinking of moving? Start with our $99 video audit: a recorded walkthrough of your store with three ranked fixes. Link in bio.
 
 #shopify #ecommerce #woocommerce #smallbusiness #shopifystore
+
+## Newsletter
+
+Written on the Desk (Write now, 2026-12-08). Kept as written.
+
+Subject: Four signs it’s time to move to Shopify
+
+Preview: And how to move without losing your Google rankings.
+
+If your store takes more work to keep running than to sell from, it’s time to move to Shopify.
+
+Here are the four signs we see most:
+
+→ You spend more time maintaining the site than selling on it
+→ Checkout and payments are held together with plugins
+→ You’ve outgrown your builder: stock, subscriptions, wholesale
+→ You want one stock count across your site, shop and marketplaces
+
+The fear that stops most people is losing their Google rankings. Moving platform doesn’t cost rankings by itself. Missing redirects and lost page content do. Redirect every old URL, keep what already ranks, and your rankings move with you.
+
+Moving to Shopify starts from $1,500. Not sure you’re ready? Our $99 video audit is a recorded walkthrough of your store with three ranked fixes. If moving isn’t the right first step, we’ll say so.
+
+[Button: Book a $99 video audit → /pages/request-audit]
 
 ## Article
 
